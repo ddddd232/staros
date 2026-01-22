@@ -1,0 +1,2 @@
+# staros
+os
